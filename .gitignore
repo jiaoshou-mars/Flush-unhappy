@@ -1,0 +1,52 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+app/dist/
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+keys/
+private-keys/
+cloud-keys/
+*private*/
+*secret*/
+
+# Deployment-only local notes and archives
+1.0版部署prompt.txt
+*.tar.gz
+*.zip
+*.bak
+*.backup
+*.conf
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+

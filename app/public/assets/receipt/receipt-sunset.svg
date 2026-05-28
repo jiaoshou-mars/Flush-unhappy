@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="柔软晚霞和远山">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd7b5"/><stop offset=".48" stop-color="#ffdce9"/><stop offset="1" stop-color="#d9f7ff"/></linearGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="52" fill="url(#g)"/>
+  <circle cx="618" cy="150" r="88" fill="#fff2a8" opacity=".82"/>
+  <path d="M0 330 C100 260 178 352 260 286 C350 214 430 324 520 260 C635 178 708 285 800 220 L800 520 L0 520 Z" fill="url(#m)" opacity=".42"/>
+  <path d="M0 400 C135 330 260 430 398 365 C520 308 640 342 800 290 L800 520 L0 520 Z" fill="#ffffff" opacity=".58"/>
+  <path d="M0 430 C168 390 284 450 428 410 C550 376 672 398 800 360 L800 520 L0 520 Z" fill="#7dd3fc" opacity=".35"/>
+  <g fill="#fff" opacity=".65"><circle cx="146" cy="142" r="8"/><circle cx="195" cy="104" r="5"/><circle cx="714" cy="240" r="7"/></g>
+</svg>

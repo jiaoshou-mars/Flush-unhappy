@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="下水道出口的蓝色海面">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9fdff"/><stop offset=".56" stop-color="#bdefff"/><stop offset="1" stop-color="#fff7df"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="52" fill="url(#g)"/>
+  <path d="M0 305 C110 260 190 350 310 300 C420 254 515 336 640 286 C718 255 760 260 800 246 L800 520 L0 520 Z" fill="url(#wave)" opacity=".66"/>
+  <path d="M0 358 C96 328 190 390 302 354 C418 318 528 378 650 340 C714 320 760 326 800 312 L800 520 L0 520 Z" fill="#ffffff" opacity=".62"/>
+  <path d="M0 420 C150 375 260 458 408 412 C520 378 650 420 800 386 L800 520 L0 520 Z" fill="#fff2b8" opacity=".42"/>
+  <g fill="#fff" opacity=".78"><circle cx="580" cy="170" r="18"/><circle cx="632" cy="204" r="10"/><circle cx="516" cy="220" r="7"/><circle cx="690" cy="150" r="6"/></g>
+</svg>

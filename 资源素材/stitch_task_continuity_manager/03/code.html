@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>冲走不开心 - 仪式</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Plus Jakarta Sans (Used for English/Numbers in design system, fallback for Chinese) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration (Design System) -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#e4e3db",
+                    "outline": "#926e6d",
+                    "outline-variant": "#e8bcbb",
+                    "on-background": "#291716",
+                    "surface-variant": "#fddad9",
+                    "surface-bright": "#fff8f7",
+                    "surface-container-low": "#fff0ef",
+                    "primary-fixed": "#ffdad8",
+                    "tertiary-fixed-dim": "#b5cbc6",
+                    "surface-container-high": "#ffe1e0",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#ffb3b1",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#402b2a",
+                    "on-tertiary-fixed-variant": "#364b47",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#474742",
+                    "on-primary-fixed": "#410007",
+                    "secondary-fixed-dim": "#c8c7bf",
+                    "on-primary-fixed-variant": "#92001d",
+                    "secondary-fixed": "#e4e3db",
+                    "secondary": "#5f5f59",
+                    "tertiary-container": "#647974",
+                    "primary": "#bb0028",
+                    "surface-tint": "#bf0029",
+                    "inverse-on-surface": "#ffedeb",
+                    "on-primary-container": "#fffbff",
+                    "on-surface": "#291716",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#ffe9e8",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#f4fffb",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#d1e7e2",
+                    "inverse-primary": "#ffb3b1",
+                    "on-surface-variant": "#5e3f3e",
+                    "primary-container": "#e80535",
+                    "surface-container-highest": "#fddad9",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#1b1c17",
+                    "on-secondary-container": "#65655f",
+                    "surface": "#fff8f7",
+                    "tertiary": "#4b605c",
+                    "background": "#fff8f7",
+                    "on-tertiary-fixed": "#0b1f1c",
+                    "surface-dim": "#f5d2d0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-padding": "24px",
+                    "touch-target": "48px",
+                    "section-margin": "48px",
+                    "element-gap": "16px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "label-md": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "headline-lg": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "headline-xl": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "headline-lg-mobile": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "headline-md": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "body-lg": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ],
+                    "button-text": [
+                            "Plus Jakarta Sans", "sans-serif"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-xl": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "button-text": [
+                            "16px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            },
+            "animation": {
+                'float': 'float 6s ease-in-out infinite',
+                'pulse-soft': 'pulse-soft 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                'vortex': 'vortex 1s ease-in forwards',
+                'pop-up': 'popUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+                'fade-up-out': 'fadeUpOut 1.5s ease-out forwards',
+            },
+            "keyframes": {
+                float: {
+                    '0%, 100%': { transform: 'translateY(0)' },
+                    '50%': { transform: 'translateY(-15px)' },
+                },
+                'pulse-soft': {
+                    '0%, 100%': { opacity: 1, transform: 'scale(1)' },
+                    '50%': { opacity: 0.8, transform: 'scale(1.05)' },
+                },
+                vortex: {
+                    '0%': { transform: 'scale(1) rotate(0deg)', opacity: 1 },
+                    '50%': { transform: 'scale(0.5) rotate(180deg)', opacity: 0.8 },
+                    '100%': { transform: 'scale(0) rotate(720deg)', opacity: 0 },
+                },
+                popUp: {
+                    '0%': { transform: 'scale(0.8)', opacity: 0 },
+                    '100%': { transform: 'scale(1)', opacity: 1 },
+                },
+                fadeUpOut: {
+                    '0%': { transform: 'translateY(0) scale(1)', opacity: 1 },
+                    '50%': { transform: 'translateY(-30px) scale(1.2)', opacity: 1 },
+                    '100%': { transform: 'translateY(-60px) scale(0.8)', opacity: 0 },
+                }
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Claymorphism Utilities */
+        .clay-card {
+            background-color: theme('colors.surface-container-low');
+            border-radius: theme('borderRadius.lg');
+            box-shadow: 
+                8px 8px 16px rgba(187, 0, 40, 0.05),
+                -8px -8px 16px rgba(255, 255, 255, 0.8),
+                inset 2px 2px 4px rgba(255, 255, 255, 0.6),
+                inset -2px -2px 4px rgba(187, 0, 40, 0.03);
+        }
+        
+        .clay-btn-primary {
+            background-color: theme('colors.primary');
+            color: theme('colors.on-primary');
+            border-radius: theme('borderRadius.full');
+            box-shadow: 
+                0 10px 25px rgba(187, 0, 40, 0.3),
+                inset 2px 2px 5px rgba(255, 255, 255, 0.4),
+                inset -4px -4px 10px rgba(0, 0, 0, 0.2);
+            transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .clay-btn-primary:hover {
+            transform: scale(1.02);
+            box-shadow: 
+                0 15px 30px rgba(187, 0, 40, 0.35),
+                inset 2px 2px 6px rgba(255, 255, 255, 0.5),
+                inset -4px -4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .clay-btn-primary:active {
+            transform: scale(0.95);
+            box-shadow: 
+                0 5px 10px rgba(187, 0, 40, 0.2),
+                inset 4px 4px 10px rgba(0, 0, 0, 0.2),
+                inset -2px -2px 5px rgba(255, 255, 255, 0.2);
+        }
+
+        .clay-recessed {
+            background-color: theme('colors.surface');
+            box-shadow: 
+                inset 4px 4px 8px rgba(187, 0, 40, 0.06),
+                inset -4px -4px 8px rgba(255, 255, 255, 0.9);
+        }
+
+        /* Floating Combo Tag */
+        .combo-tag {
+            position: absolute;
+            pointer-events: none;
+            z-index: 50;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            color: theme('colors.primary');
+            text-shadow: 2px 2px 0px white, -2px -2px 0px white, 2px -2px 0px white, -2px 2px 0px white;
+        }
+
+        /* Water splash effect element */
+        .splash-ring {
+            position: absolute;
+            border-radius: 50%;
+            border: 4px solid theme('colors.primary-fixed-dim');
+            opacity: 0;
+            pointer-events: none;
+            transform: translate(-50%, -50%) scale(0);
+        }
+        
+        @keyframes splashExpand {
+            0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0.8; border-width: 10px; }
+            100% { transform: translate(-50%, -50%) scale(2); opacity: 0; border-width: 0px; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-container-padding py-unit h-touch-target bg-surface dark:bg-on-background shadow-[0_8px_30px_rgb(187,0,40,0.08)] shadow-[inset_4px_4px_8px_rgba(255,255,255,0.8),inset_-4px_-4px_8px_rgba(187,0,40,0.1)] docked full-width top-0 z-40 sticky">
+<div class="flex items-center gap-element-gap">
+<button class="flex items-center justify-center text-primary dark:text-primary-fixed hover:scale-105 transition-transform duration-200 active:scale-95 transition-all duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bubble_chart</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md text-primary dark:text-primary-fixed tracking-tight">冲走不开心</h1>
+</div>
+<div class="flex items-center">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden hover:scale-105 transition-transform duration-200 active:scale-95 transition-all duration-150 border-2 border-surface shadow-[inset_1px_1px_3px_rgba(0,0,0,0.1)]">
+<span class="material-symbols-outlined text-secondary text-sm">person</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-container-padding py-section-margin relative overflow-hidden pb-32">
+<!-- Ambient Background Elements (Emotional Alchemy) -->
+<div class="absolute top-1/4 left-10 w-64 h-64 bg-surface-variant rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse-soft"></div>
+<div class="absolute bottom-1/3 right-10 w-72 h-72 bg-surface-container-high rounded-full mix-blend-multiply filter blur-3xl opacity-60 animate-pulse-soft" style="animation-delay: 1s;"></div>
+<!-- The Ritual Centerpiece -->
+<div class="relative z-10 flex flex-col items-center w-full max-w-md">
+<!-- Hero Character Container -->
+<div class="relative w-full aspect-square max-w-[320px] mb-8 animate-float">
+<!-- Inner glow/shadow for depth -->
+<div class="absolute inset-0 rounded-full bg-primary-fixed opacity-20 filter blur-xl"></div>
+<!-- The Toilet Character -->
+<div class="relative w-full h-full rounded-[3rem] clay-card overflow-hidden border-4 border-white/50 flex items-center justify-center p-4">
+<img alt="Cute toilet character ready to flush worries away" class="w-full h-full object-contain drop-shadow-xl z-10 transition-transform duration-300" id="hero-character" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyeBlc3vvoKfaeW0nFM0ru-u3MgIGPR6jh_oL1IxoL28J8r5RtF1aQr7tK18HDiNpk-ap3j5osDPlqtdPhVzJhFH5v9nFNiXs1lBBQ-lxqQ5CQ0z7jWFqyEAcz0WnsPgVmyaAfP8j8Y_WdtVHlgcpgZCUJNr9aEFC0CB_A5JCNXk999bcV_LVE8nhOzjQSiWw-tnYGS1bBGCYbsh6YjHYuyxns9vTg1bJAfKw9qPTxrAoRBJnzjck30X9PSk20xVBX6COHmWVAtVc"/>
+<!-- The Paper Ball (Unhappy Thought) - Positioned to look like it's inside/ready -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 bg-secondary-container rounded-full shadow-[inset_-3px_-3px_8px_rgba(0,0,0,0.2),inset_3px_3px_8px_rgba(255,255,255,0.8)] z-20 flex items-center justify-center rotate-12 transition-all duration-500" id="paper-ball">
+<span class="material-symbols-outlined text-outline">description</span>
+</div>
+<!-- Water visual elements hidden until active -->
+<div class="absolute inset-0 flex items-center justify-center opacity-0 pointer-events-none z-15" id="vortex-container">
+<div class="w-48 h-48 rounded-full border-8 border-primary-fixed border-t-primary animate-spin opacity-50" style="animation-duration: 0.5s;"></div>
+<div class="absolute w-32 h-32 rounded-full border-4 border-tertiary-fixed border-b-tertiary animate-spin opacity-60" style="animation-duration: 0.3s; animation-direction: reverse;"></div>
+</div>
+</div>
+</div>
+<!-- Contextual Text -->
+<div class="text-center mb-10">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">准备好了吗？</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mx-auto">多点几次，把烦恼彻底冲得一干二净！</p>
+</div>
+<!-- The Flush Action Area -->
+<div class="relative w-full flex justify-center mt-4">
+<!-- Combo Counter Display (Hidden initially) -->
+<div class="absolute -top-16 opacity-0 transition-opacity duration-200 flex flex-col items-center" id="combo-display">
+<span class="font-label-md text-label-md text-primary-container bg-surface-container-high px-4 py-1 rounded-full shadow-sm mb-1">连击加成!</span>
+<div class="font-headline-xl text-headline-xl text-primary font-black drop-shadow-md tracking-tighter" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+                        x<span id="combo-count">1</span>
+</div>
+</div>
+<!-- Main Flush Button -->
+<button class="clay-btn-primary w-40 h-40 rounded-full flex flex-col items-center justify-center gap-2 relative z-30 group touch-manipulation" id="flush-btn">
+<span class="material-symbols-outlined text-4xl group-hover:animate-bounce">water_drop</span>
+<span class="font-button-text text-button-text text-xl font-bold">一键冲掉</span>
+<!-- Ripple effect container inside button -->
+<div class="absolute inset-0 rounded-full overflow-hidden pointer-events-none">
+<div class="ripple hidden absolute bg-white/30 rounded-full transform -translate-x-1/2 -translate-y-1/2 animate-[ping_0.5s_cubic-bezier(0,0,0.2,1)_1]"></div>
+</div>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-surface-container dark:bg-surface-dim border-t-0 shadow-[0_-10px_40px_rgba(187,0,40,0.1)] shadow-[inset_2px_2px_5px_rgba(255,255,255,0.6),inset_-2px_-2px_5px_rgba(0,0,0,0.05)] rounded-t-lg md:hidden">
+<!-- Inactive: 倾诉 -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 px-4 py-2 hover:text-primary transition-colors duration-300 active:scale-90 transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined mb-1">chat_bubble</span>
+<span class="font-label-md text-label-md">倾诉</span>
+</a>
+<!-- Active: 仪式 (Current Context) -->
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl px-6 py-2 shadow-[4px_4px_10px_rgba(187,0,40,0.3),inset_2px_2px_4px_rgba(255,255,255,0.4)] active:scale-90 transition-all duration-200 ease-out font-bold" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-md text-label-md">仪式</span>
+</a>
+<!-- Inactive: 记录 -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 px-4 py-2 hover:text-primary transition-colors duration-300 active:scale-90 transition-all duration-200 ease-out" href="#">
+<span class="material-symbols-outlined mb-1">history_edu</span>
+<span class="font-label-md text-label-md">记录</span>
+</a>
+</nav>
+<!-- Interactive Logic -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const flushBtn = document.getElementById('flush-btn');
+            const paperBall = document.getElementById('paper-ball');
+            const heroCharacter = document.getElementById('hero-character');
+            const vortexContainer = document.getElementById('vortex-container');
+            const comboDisplay = document.getElementById('combo-display');
+            const comboCountEl = document.getElementById('combo-count');
+            
+            let clickCount = 0;
+            let comboTimer = null;
+            let isFlushing = false;
+
+            // Handle Combo and Flush Action
+            flushBtn.addEventListener('click', (e) => {
+                if (isFlushing && clickCount >= 10) return; // Cap at 10 to trigger final animation
+
+                clickCount++;
+                
+                // Haptic feedback if available
+                if (window.navigator && window.navigator.vibrate) {
+                    window.navigator.vibrate(50);
+                }
+
+                // 1. Show Combo Display
+                comboCountEl.innerText = clickCount;
+                comboDisplay.classList.remove('opacity-0');
+                comboDisplay.classList.add('animate-pop-up');
+                
+                // Reset combo display animation
+                setTimeout(() => {
+                    comboDisplay.classList.remove('animate-pop-up');
+                }, 100);
+
+                // 2. Create Floating Tag (e.g. "冲洗 x3")
+                createFloatingTag(e.clientX, e.clientY, `冲洗 x${clickCount}`);
+
+                // 3. Create Splash Ring around button
+                createSplashRing(flushBtn);
+
+                // 4. Jiggle the toilet character to show reaction
+                heroCharacter.style.transform = `scale(${1 + (clickCount * 0.02)}) rotate(${(Math.random() - 0.5) * 10}deg)`;
+                setTimeout(() => {
+                    if(!isFlushing) heroCharacter.style.transform = 'scale(1) rotate(0deg)';
+                }, 200);
+
+                // Reset combo timer
+                clearTimeout(comboTimer);
+                
+                // If reached max combo or user stops clicking for 1 second, trigger the final flush
+                if (clickCount >= 10) {
+                    executeFinalFlush();
+                } else {
+                    comboTimer = setTimeout(() => {
+                        if (clickCount > 0) executeFinalFlush();
+                    }, 1000);
+                }
+            });
+
+            function createFloatingTag(x, y, text) {
+                const tag = document.createElement('div');
+                tag.className = 'combo-tag font-headline-md text-headline-md animate-fade-up-out';
+                tag.innerText = text;
+                
+                // Randomize position slightly around the click
+                const offsetX = (Math.random() - 0.5) * 100;
+                tag.style.left = `${x + offsetX}px`;
+                tag.style.top = `${y - 50}px`;
+                
+                // Randomize color slightly between primary and tertiary
+                const colors = ['#bb0028', '#e80535', '#4b605c'];
+                tag.style.color = colors[Math.floor(Math.random() * colors.length)];
+                
+                document.body.appendChild(tag);
+                
+                setTimeout(() => {
+                    tag.remove();
+                }, 1500);
+            }
+
+            function createSplashRing(parent) {
+                const ring = document.createElement('div');
+                ring.className = 'splash-ring';
+                ring.style.animation = 'splashExpand 0.6s cubic-bezier(0.1, 0.8, 0.3, 1) forwards';
+                ring.style.left = '50%';
+                ring.style.top = '50%';
+                ring.style.width = '100%';
+                ring.style.height = '100%';
+                parent.appendChild(ring);
+                
+                setTimeout(() => {
+                    ring.remove();
+                }, 600);
+            }
+
+            function executeFinalFlush() {
+                if (isFlushing) return;
+                isFlushing = true;
+                
+                // Long vibration for final flush
+                if (window.navigator && window.navigator.vibrate) {
+                    window.navigator.vibrate([100, 50, 200]);
+                }
+
+                // Hide combo display slowly
+                comboDisplay.style.opacity = '0';
+
+                // Show vortex
+                vortexContainer.style.opacity = '1';
+                
+                // Animate paper ball down the drain
+                paperBall.classList.add('animate-vortex');
+                
+                // Button visual feedback
+                flushBtn.classList.add('opacity-50', 'pointer-events-none', 'scale-95');
+
+                // Reset after animation completes
+                setTimeout(() => {
+                    // Reset states
+                    paperBall.classList.remove('animate-vortex');
+                    vortexContainer.style.opacity = '0';
+                    clickCount = 0;
+                    isFlushing = false;
+                    comboCountEl.innerText = "1";
+                    flushBtn.classList.remove('opacity-50', 'pointer-events-none', 'scale-95');
+                    
+                    // Optional: Show a success toast or transition here
+                    createFloatingTag(window.innerWidth / 2, window.innerHeight / 2, '干得漂亮！');
+                }, 1500);
+            }
+        });
+    </script>
+</body></html>

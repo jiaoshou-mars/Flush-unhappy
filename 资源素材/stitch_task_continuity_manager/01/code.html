@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>冲走不开心 - 打包</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @keyframes jiggle {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            25% { transform: scale(1.05) rotate(-2deg); }
+            75% { transform: scale(1.05) rotate(2deg); }
+        }
+        .jiggle-animation {
+            animation: jiggle 0.6s ease-in-out;
+        }
+        .clay-card {
+            background: #ffffff80;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 
+                0 10px 30px -10px rgba(178, 33, 86, 0.1),
+                inset 0 2px 4px rgba(255, 255, 255, 0.8);
+        }
+        .clay-button {
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 
+                0 8px 20px -6px rgba(178, 33, 86, 0.4),
+                inset 0 -4px 0 rgba(0, 0, 0, 0.1),
+                inset 0 2px 4px rgba(255, 255, 255, 0.4);
+        }
+        .clay-button:active {
+            transform: scale(0.95);
+            box-shadow: 
+                0 4px 10px -4px rgba(178, 33, 86, 0.4),
+                inset 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .soft-well {
+            box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+        .bg-radial-gradient {
+            background: radial-gradient(circle at top right, #ffd9df 0%, #fbf9f1 60%);
+        }
+        .sticker-chip {
+            transition: all 0.2s ease;
+        }
+        .sticker-chip.active {
+            transform: translateY(-4px) rotate(-2deg);
+            box-shadow: 0 8px 15px rgba(178, 33, 86, 0.2);
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-variant": "#e4e3db",
+                "surface-bright": "#fbf9f1",
+                "on-secondary-container": "#0a6e6c",
+                "inverse-surface": "#30312c",
+                "error-container": "#ffdad6",
+                "surface-container-high": "#eae8e0",
+                "secondary-fixed": "#a0f1ee",
+                "on-primary-fixed": "#3f0018",
+                "surface-dim": "#dcdad2",
+                "primary-fixed": "#ffd9df",
+                "primary-container": "#ff5e8e",
+                "secondary": "#006a68",
+                "on-surface-variant": "#584145",
+                "on-tertiary-container": "#493f19",
+                "on-surface": "#1b1c17",
+                "error": "#ba1a1a",
+                "on-error-container": "#93000a",
+                "outline-variant": "#dfbec4",
+                "tertiary-fixed": "#f2e2ae",
+                "surface-container-highest": "#e4e3db",
+                "secondary-fixed-dim": "#84d4d1",
+                "background": "#fbf9f1",
+                "tertiary-container": "#b9ab7b",
+                "on-secondary": "#ffffff",
+                "primary-fixed-dim": "#ffb1c1",
+                "tertiary": "#695e35",
+                "outline": "#8c7075",
+                "inverse-primary": "#ffb1c1",
+                "surface-container-low": "#f5f4ec",
+                "surface-container-lowest": "#ffffff",
+                "on-primary-container": "#65002a",
+                "on-background": "#1b1c17",
+                "tertiary-fixed-dim": "#d5c694",
+                "on-tertiary-fixed-variant": "#504620",
+                "surface-tint": "#b22156",
+                "on-error": "#ffffff",
+                "inverse-on-surface": "#f3f1e9",
+                "on-tertiary": "#ffffff",
+                "secondary-container": "#9deeeb",
+                "on-primary": "#ffffff",
+                "surface-container": "#f0eee6",
+                "on-secondary-fixed-variant": "#00504e",
+                "primary": "#b22156",
+                "on-tertiary-fixed": "#221b00",
+                "on-secondary-fixed": "#00201f",
+                "on-primary-fixed-variant": "#8f003f",
+                "surface": "#fbf9f1"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "unit": "8px",
+                "stack-gap": "12px",
+                "gutter": "16px",
+                "section-margin": "48px",
+                "container-padding": "24px"
+        },
+        "fontFamily": {
+                "headline-sm": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "label-bold": [
+                        "Be Vietnam Pro"
+                ],
+                "body-md": [
+                        "Be Vietnam Pro"
+                ],
+                "label-sm": [
+                        "Be Vietnam Pro"
+                ],
+                "body-lg": [
+                        "Be Vietnam Pro"
+                ],
+                "headline-md": [
+                        "Plus Jakarta Sans"
+                ]
+        },
+        "fontSize": {
+                "headline-sm": [
+                        "22px",
+                        {
+                                "lineHeight": "1.4",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "label-bold": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "28px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden bg-radial-gradient">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-container-padding h-16 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-white/20 shadow-[0_4px_30px_rgba(0,0,0,0.05)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[28px]" data-icon="bubble_chart">bubble_chart</span>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-container tracking-tight">冲走不开心</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-primary hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-container-padding max-w-2xl mx-auto min-h-screen flex flex-col items-center">
+<!-- Hero Section -->
+<div class="text-center mb-10 w-full">
+<div class="inline-block p-4 rounded-full bg-primary-fixed/30 mb-6 hover:scale-110 transition-transform cursor-pointer">
+<img alt="Toilet Mascot" class="w-24 h-24 object-contain" data-alt="A whimsical, claymorphic 3D character illustration of a friendly, smiling white toilet mascot with rosy cheeks. The character is set against a soft pastel pink background with floating iridescent bubbles. The visual style is playful and squishy, using high-key lighting and a modern glassmorphism aesthetic consistent with a gentle, healing mental health app." src="https://lh3.googleusercontent.com/aida/ADBb0uil9m11omvyy1-Dd3-NzGGyD-CPn-m8HYB24Zl3r-u6Wgcb3-TYFx7Po0aVlvdwfn-zg4z9cHei-cNupxqD7dY-a2bLNhMUT4oPiOVbxqLqg3fA3tM6cZa1P536x-iboFJlIbpFciJF83enwvCYcsDJBSDaffPv8SvcegvEV9mSuOoJ8hThmr_eORFtADovNIJA04qGyzhR5RXWalLVsOSvIZnA_g_REXb2caYGSl5IHruECajKY48zKq8"/>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container leading-tight mb-3 pb-1">冲走不开心</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[280px] mx-auto">
+                写下你不被看见的坏情绪，及时冲走它
+            </p>
+</div>
+<!-- Input Section: The Secret Box -->
+<div class="clay-card w-full p-6 rounded-[32px] mb-8 relative overflow-hidden">
+<!-- Decorative "clay" accent -->
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-secondary-container/40 rounded-full blur-xl"></div>
+<div class="mb-6">
+<label class="block font-label-bold text-label-bold text-outline mb-3 ml-2" for="vent-area">我的秘密树洞</label>
+<textarea class="w-full h-48 p-5 rounded-[24px] bg-surface-container-low border-none focus:ring-2 focus:ring-primary/20 text-on-surface font-body-md soft-well resize-none placeholder:text-outline-variant transition-all" id="vent-area" placeholder="把那些令你烦恼的、沮丧的、愤怒的小事都写在这里..."></textarea>
+</div>
+<!-- Sticker Chips Selection -->
+<div>
+<p class="font-label-bold text-label-bold text-outline mb-4 ml-2">这些坏情绪属于...</p>
+<div class="flex flex-wrap gap-3">
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-secondary-fixed text-on-secondary-fixed border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        工作
+                    </button>
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-primary-fixed text-on-primary-fixed border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        感情
+                    </button>
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-tertiary-fixed text-on-tertiary-fixed border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        瞎焦虑
+                    </button>
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-secondary-container text-on-secondary-container border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        就是烦
+                    </button>
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-surface-container-highest text-on-surface-variant border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        社交电量低
+                    </button>
+<button class="sticker-chip px-5 py-2.5 rounded-full font-label-bold text-label-bold bg-surface-variant text-outline border border-white/40 shadow-sm" onclick="this.classList.toggle('active')">
+                        其他
+                    </button>
+</div>
+</div>
+</div>
+<!-- Main CTA -->
+<div class="w-full mt-auto">
+<button class="clay-button w-full h-16 rounded-full text-white font-headline-sm flex items-center justify-center gap-3 transition-colors group bg-primary-container hover:opacity-90" id="flush-btn">
+<span class="material-symbols-outlined text-[28px] group-hover:rotate-12 transition-transform" data-icon="water_drop">water_drop</span>
+                打包不开心
+            </button>
+<p class="text-center text-label-sm text-outline mt-4 font-label-sm">所有文字将在冲水后永久消失</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pt-3 pb-8 bg-surface-container/60 dark:bg-surface-container-highest/60 backdrop-blur-2xl border-t border-white/30 rounded-t-[32px] shadow-[0_-8px_40px_rgba(178,33,86,0.12)]">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-6 py-2 shadow-[inset_0_2px_4px_rgba(255,255,255,0.4)]" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="font-label-bold text-label-bold">倾诉</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:bg-secondary-container/50 rounded-full transition-colors p-2" href="#">
+<span class="material-symbols-outlined" data-icon="water_drop">water_drop</span>
+<span class="font-label-bold text-label-bold">仪式</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 hover:bg-secondary-container/50 rounded-full transition-colors p-2" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-label-bold text-label-bold">记录</span>
+</a>
+</nav>
+<!-- Interaction Script -->
+<script>
+        const flushBtn = document.getElementById('flush-btn');
+        const ventArea = document.getElementById('vent-area');
+        
+        flushBtn.addEventListener('click', () => {
+            if (ventArea.value.trim() === '') {
+                ventArea.classList.add('shake');
+                setTimeout(() => ventArea.classList.remove('shake'), 500);
+                return;
+            }
+            
+            // Interaction: Visual feedback
+            flushBtn.classList.add('jiggle-animation');
+            
+            // Micro-interaction: Mimic flushing
+            setTimeout(() => {
+                ventArea.style.transition = 'all 1s cubic-bezier(0.4, 0, 0.2, 1)';
+                ventArea.style.transform = 'scale(0) rotate(15deg)';
+                ventArea.style.opacity = '0';
+                
+                setTimeout(() => {
+                    alert('不开心已被成功打包并冲走！✨');
+                    ventArea.value = '';
+                    ventArea.style.transform = 'scale(1) rotate(0deg)';
+                    ventArea.style.opacity = '1';
+                }, 1100);
+            }, 600);
+        });
+
+        // Toggle Active State for Chips
+        document.querySelectorAll('.sticker-chip').forEach(chip => {
+            chip.addEventListener('click', () => {
+                document.querySelectorAll('.sticker-chip').forEach(c => c !== chip && c.classList.remove('active'));
+                chip.classList.toggle('active');
+            });
+        });
+    </script>
+<style>
+        .shake {
+            animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-1px, 0, 0); }
+            20%, 80% { transform: translate3d(2px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+            40%, 60% { transform: translate3d(4px, 0, 0); }
+        }
+    </style>
+</body></html>
